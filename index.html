@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Climate finance intelligence hub</title>
+<meta name="description" content="Daily and weekly briefings on climate finance, public finance, development finance and AI, with dated sources, deals and learning resources.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a3b2a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a3b2a'/%3E%3Cpath d='M8 23V17M16 23V12M24 23V7' stroke='%234fdc9c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#eef5f0);--soft:light-dark(#4b5650,#a9bab0);--line:light-dark(#dbe3de,#22352b);--mist:light-dark(#eafaf2,#0f2419);--go:light-dark(#00713f,#4fdc9c);--fill:light-dark(#00713f,#4fdc9c);--onfill:light-dark(#fff,#04140d);--band:light-dark(#0a3b2a,#0c3022);--warn:light-dark(#8a4b00,#f0b45c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:500;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.6vw,46px);letter-spacing:-.02em}h2{font-size:25px;letter-spacing:-.01em}h3{font-size:19px;line-height:1.28}
+p{margin:0;max-width:68ch}ul{margin:0;padding-left:20px}li{margin:4px 0;max-width:68ch}
+a{color:var(--go);text-underline-offset:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px;border-radius:4px}
+button,select,input,textarea{font:inherit;color:inherit}
+button,.btn{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer;font-weight:500}
+button:hover{border-color:var(--go)}button[aria-pressed=true]{background:var(--fill);border-color:var(--fill);color:var(--onfill)}
+select,input[type=search]{width:100%;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+textarea{width:100%;min-height:88px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);resize:vertical}
+label{display:block;font-size:14px;color:var(--soft)}
+[hidden]{display:none!important}
+#app{display:grid;grid-template-columns:minmax(0,1fr)}
+#side{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);max-height:100vh;overflow-y:auto}
+#brand{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px}
+#brand a{font:600 17px/1.2 "Space Grotesk",Inter,sans-serif;color:var(--ink);text-decoration:none;padding:10px 0}
+#nav{display:none;padding:0 16px 20px;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#nav.on{display:grid}
+#nav h2{font:500 14px/1.4 Inter,sans-serif;color:var(--soft);margin:0 0 4px;letter-spacing:0}
+#nav a{display:flex;justify-content:space-between;gap:8px;align-items:center;min-height:44px;padding:6px 10px;margin-inline:-10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.25}
+#nav a:hover{background:var(--mist)}#nav a[aria-current]{background:var(--mist);color:var(--go);font-weight:600}
+#nav a span{font-size:13px;color:var(--soft);font-weight:400}
+#stamp{padding:0 16px 16px;font-size:13px;color:var(--soft);display:none}
+.pad{padding-inline:clamp(16px,3.4vw,48px)}.wrap{max-width:1240px}
+.band{background:var(--band);color:#fff;padding-block:clamp(28px,4vw,52px)}
+.band .soft{color:#c3dccf}.band a{color:#fff}
+.hero{display:grid;gap:36px}.hero p{font-size:17px;margin-top:16px}.hero h2{font-size:19px;margin:28px 0 8px}.hero .gap h2{margin:0 0 2px}.hero .date{margin:0 0 12px;font-size:15px}
+.gap{display:grid;gap:14px;align-content:start}.gap h2{font-size:19px;margin-bottom:2px}
+.gap a{display:block;text-decoration:none;padding:4px 0}.gap a:hover b{text-decoration:underline}
+.gap .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:15px}.gap b{font-weight:500}
+.gap .pc{font:500 20px/1 "Space Grotesk",Inter,sans-serif;flex:none}
+.track{height:10px;border-radius:4px;background:#ffffff2e;margin:6px 0 5px;overflow:hidden}.track i{display:block;height:100%;min-width:3px;background:#4fdc9c;border-radius:0 4px 4px 0}
+.gap small{font-size:13px;color:#c3dccf;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.body{padding-block:clamp(24px,3vw,40px) 72px;display:grid;gap:36px}
+.head{display:grid;gap:12px}.head p{color:var(--soft)}
+.cols{display:grid;gap:36px}.stackv{display:grid;gap:14px;align-content:start}
+.panel{background:var(--mist);border-radius:12px;padding:20px;display:grid;gap:10px;align-content:start}
+.panel ul{padding-left:18px}
+.item{border-top:1px solid var(--line);padding:18px 0}.item:last-child{border-bottom:1px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--soft);margin-bottom:6px;align-items:center}
+.age{font-weight:600;color:var(--soft)}.age.new{color:var(--onfill);background:var(--fill);padding:0 8px;border-radius:4px}.age.rec{color:var(--go)}
+.item h3 a{color:var(--ink);text-decoration:none}.item h3 a:hover{text-decoration:underline}
+.item.read h3 a{color:var(--soft)}
+.item>p{margin-top:6px}.amt{font:500 22px/1.2 "Space Grotesk",Inter,sans-serif;margin-top:6px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}.acts .link{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+.more{margin-top:18px;display:grid;gap:18px}h4{font:600 15px/1.4 Inter,sans-serif;margin:0 0 4px}
+.duo{display:grid;gap:18px}.duo>div{background:var(--mist);border-radius:10px;padding:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:0;font-weight:500}dl{margin:0}
+.small{font-size:14px;color:var(--soft)}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.filters .wide{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.group{display:grid;gap:12px}.group>h2{padding-top:4px}
+.bars{display:grid;gap:12px}.bars div{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 84px;gap:12px;align-items:center;font-size:15px}.bars i{display:block;height:14px;background:var(--fill);border-radius:0 4px 4px 0;min-width:2px}.bars b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.when{display:grid;grid-template-columns:minmax(0,1fr);gap:2px 20px;border-top:1px solid var(--line);padding:14px 0}.when b{font-weight:600}
+.empty{padding:36px 20px;background:var(--mist);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-weight:600;font-size:14px;color:var(--soft)}td,th{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#say{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;z-index:9;max-width:calc(100vw - 32px)}
+@media(min-width:620px){#nav{grid-template-columns:repeat(4,minmax(0,1fr))}.filters{grid-template-columns:repeat(4,minmax(0,1fr))}.duo{grid-template-columns:1fr 1fr}.when{grid-template-columns:190px minmax(0,1fr)}}
+@media(min-width:1000px){#app{grid-template-columns:256px minmax(0,1fr)}#side{height:100vh;border:0;border-right:1px solid var(--line)}#brand{padding:20px 22px 12px}#menu{display:none}#nav,#nav.on{display:grid;grid-template-columns:minmax(0,1fr);padding:4px 22px 16px}#nav a{min-height:36px}#stamp{display:block;padding:0 22px 20px}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}.cols{grid-template-columns:minmax(0,1fr) 300px;gap:48px}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 8em}.stack td::before{content:attr(data-l);float:left;width:7.5em;margin-left:-8em;color:var(--soft)}.bars div{grid-template-columns:minmax(0,104px) minmax(0,1fr) 72px}}
+@media(prefers-reduced-motion:no-preference){#nav a,button{transition:background .15s,border-color .15s}}
+</style></head><body>
+<div id="app">
+<header id="side"><div id="brand"><a href="#today">Climate finance intelligence hub</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button></div>
+<nav id="nav" aria-label="Sections"></nav><p id="stamp"></p></header>
+<main id="main" tabindex="-1"><div class="pad body"><h1>Climate finance intelligence hub</h1><p id="wait">Loading the latest briefing.</p></div></main>
+</div><div id="say" role="status" hidden></div>
+<script>
+{
+const T={cf:'Climate finance',pf:'Public finance',df:'Development finance',ai:'AI and digital government',ac:'AI and climate',gp:'Global policy and research'};
+const TD={cf:'Flows, adaptation, loss and damage, blended finance, green bonds and carbon markets.',pf:'Finance ministries: green budgeting, fiscal risk, sovereign debt, climate taxation and public investment.',df:'The World Bank Group, IMF, regional development banks and climate funds.',ai:'AI in public financial management, forecasting and government operations, and the rules that govern it.',ac:'AI for adaptation, monitoring and efficiency, beside its own use of energy, water and capital.',gp:'UN bodies, the OECD, IEA, IRENA, NGFS and research institutions.'};
+const TY={report:'Report',policy:'Policy',deal:'Deal',paper:'Research paper',news:'News',data:'Data release'};
+const V={read:['Source read','The linked page or document was opened and read.'],extract:['Checked from extracts','The full page was not read, often because the site blocks automated reading. Facts come from search extracts, so open the source before you quote it.'],reported:['Secondary source','Reported by another outlet. The original document was not read.']};
+const NAV=[['Briefings',[['today','Today'],['weekly','This week'],['archive','Archive']]],['Track',[['feed','All developments'],['reports','Reports and research'],['countries','Ministries and countries'],['deals','Deals'],['dates','Upcoming dates']]],['Themes',Object.keys(T).map(k=>['theme-'+k,T[k]])],['Learn',[['debates','Debates'],['instruments','Instruments and cases'],['ai','AI applications'],['library','Reading and courses'],['saved','Saved and notes'],['sources','Sources and method']]]];
+const $=s=>document.querySelector(s),main=$('#main');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>/^https:\/\//.test(u||'')?esc(u):'';
+const day=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const ago=s=>Math.round((today()-day(s))/864e5);
+const fmt=s=>day(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const long=s=>day(s).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const money=m=>m>=1e3?'$'+(m/1e3).toFixed(m>=1e4?0:1).replace(/\.0$/,'')+'bn':'$'+Math.round(m)+'m';
+const S={batches:{},briefings:{},kb:{},status:null,mine:{},items:[],by:{},ready:false,err:'',canSave:false,last:''};
+let F={q:'',theme:'',type:'',age:'',ver:'',unread:false},DF={fam:'',st:''},C='',IG='',shown=40,open=new Set(),drafts={},mineCol=null,booted=false;
+try{S.last=localStorage.getItem('hub-seen')||''}catch{}
+
+const age=i=>{const n=ago(i.date);return n<=7?['new','New']:n<=30?['rec','Recent']:['old',day(i.date).getFullYear()<today().getFullYear()?'Background':'Earlier this year']};
+const isNew=i=>S.last&&i.created>S.last;
+const ageTag=i=>{const a=age(i);return `<span class="age ${a[0]}">${a[1]}</span>`};
+const fam=s=>/guarant|enhance/i.test(s)?'Guarantees':/insur/i.test(s)?'Insurance':/bond/i.test(s)?'Bonds':/swap/i.test(s)?'Debt swaps':/fund|equity|catalytic|capital/i.test(s)?'Funds and equity':/grant/i.test(s)?'Grants and soft loans':/project finance/i.test(s)?'Project finance':/loan|debt/i.test(s)?'Loans':'Mixed packages';
+const FIRM=/^(approved|signed|issued|in force|secured|committed|first close|closed|disbursed)$/i;
+
+function rowBody(i){const m=S.mine[i.id]||{},v=V[i.verified]||V.extract,note=drafts[i.id]??m.note??'';
+return `<div class="more"><div><h4>Key findings</h4><ul>${(i.findings||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+${i.deal?`<dl class="facts"><div><dt>Instrument</dt><dd>${esc(i.deal.instrument)}</dd></div><div><dt>Status</dt><dd>${esc(i.deal.status)}</dd></div><div><dt>Parties</dt><dd>${esc(i.deal.parties)}</dd></div><div><dt>Sector</dt><dd>${esc(i.deal.sector)}</dd></div></dl>`:''}
+<div><h4>Why it matters</h4><p>${esc(i.why)}</p></div>
+<div class="duo"><div><h4>For policy</h4><p>${esc(i.policy)}</p></div><div><h4>For finance</h4><p>${esc(i.finance)}</p></div></div>
+<p class="small"><b>${v[0]}.</b> ${v[1]}${i.deal?.approx?' The dollar amount is an approximate conversion.':''}</p>
+${i.alt?`<p class="small">Also see: ${i.alt.map(a=>url(a.url)?`<a href="${url(a.url)}" target="_blank" rel="noopener">${esc(a.label)}</a>`:'').join(', ')}</p>`:''}
+<div><label for="note-${esc(i.id)}">Your private note</label><textarea id="note-${esc(i.id)}" data-note="${esc(i.id)}"${S.canSave?'':' disabled'}>${esc(note)}</textarea><p class="small" data-ns="${esc(i.id)}">${S.canSave?'Saves as you type, in this browser only.':'This browser is blocking storage, so notes cannot be saved.'}</p></div></div>`}
+function row(i,line){const m=S.mine[i.id]||{},o=open.has(i.id);
+return `<article class="item${m.read?' read':''}" data-id="${esc(i.id)}"><div class="meta">${ageTag(i)}<span>${esc(i.dateText||fmt(i.date))}</span><span>${esc(i.source)}</span><span>${TY[i.type]||''}</span>${i.verified!=='read'?`<span>${(V[i.verified]||V.extract)[0]}</span>`:''}${isNew(i)?'<span>Added since your last visit</span>':''}</div>
+<h3><a href="#item-${esc(i.id)}">${esc(i.title)}</a></h3>${i.deal?`<p class="amt">${esc(i.deal.text)}</p>`:''}<p>${esc(line||i.summary)}</p>
+<div class="acts"><button data-open="${esc(i.id)}" aria-expanded="${o}">${o?'Close':'Findings and implications'}</button><button data-flag="saved" aria-pressed="${!!m.saved}">${m.saved?'Saved':'Save'}</button><button data-flag="read" aria-pressed="${!!m.read}">${m.read?'Read':'Mark read'}</button>${url(i.url)?`<a class="link" href="${url(i.url)}" target="_blank" rel="noopener">Open source</a>`:''}</div>
+<div data-body>${o?rowBody(i):''}</div></article>`}
+const rows=a=>a.map(i=>row(i)).join('');
+const link=id=>S.by[id]?`<a href="#item-${esc(id)}">${esc(S.by[id].title)}</a> <span class="small">${esc(S.by[id].dateText||fmt(S.by[id].date))}</span>`:'';
+const links=a=>(a||[]).filter(x=>S.by[x]).map(x=>`<li>${link(x)}</li>`).join('');
+const ext=a=>(a||[]).filter(x=>url(x.url)).map(x=>`<li><a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a></li>`).join('');
+const head=(h,p)=>`<div class="head"><h1>${h}</h1>${p?`<p>${p}</p>`:''}</div>`;
+const page=h=>`<div class="pad"><div class="wrap body">${h}</div></div>`;
+const empty=t=>`<p class="empty">${t}</p>`;
+const opt=(v,l,c)=>`<option value="${esc(v)}"${v===c?' selected':''}>${esc(l)}</option>`;
+const kb=n=>S.kb[n]?.rows||[];
+function grouped(a){const g=[['new','New, last 7 days'],['rec','Recent, last 30 days'],['old','Older publications']];
+return g.map(([k,t])=>{const r=a.filter(i=>age(i)[0]===k);return r.length?`<section class="group"><h2>${t}</h2><div>${rows(r)}</div></section>`:''}).join('')||empty('Nothing here yet.')}
+const briefs=k=>Object.values(S.briefings).filter(b=>b.kind===k).sort((a,b)=>b.date<a.date?-1:1);
+const nextDates=n=>kb('calendar').filter(r=>ago(r.date)<=0).sort((a,b)=>a.date<b.date?-1:1).slice(0,n);
+
+const W={
+today(){return daily(briefs('daily')[0])},
+weekly(){return weekly(briefs('weekly')[0])},
+archive(){const a=[...briefs('daily'),...briefs('weekly')].sort((x,y)=>y.date<x.date?-1:1);
+return page(head('Briefing archive','Every daily and weekly briefing, newest first.')+`<div>${a.map(b=>`<div class="when"><b>${b.kind==='weekly'?'Week to ':''}${fmt(b.date)}</b><a href="#brief-${esc(b._id)}">${esc(b.headline)}</a></div>`).join('')||empty('No briefings yet.')}</div>`)},
+feed(){return page(head('All developments','Everything in the hub, newest first. Dates are when the source published, not when it was added.')+`<div class="filters">
+<div class="wide"><label for="f-q">Search titles, findings, countries and sources</label><input type="search" id="f-q" data-f="q" value="${esc(F.q)}"></div>
+<div><label for="f-theme">Theme</label><select id="f-theme" data-f="theme">${opt('','All themes',F.theme)}${Object.keys(T).map(k=>opt(k,T[k],F.theme)).join('')}</select></div>
+<div><label for="f-type">Type</label><select id="f-type" data-f="type">${opt('','All types',F.type)}${Object.keys(TY).map(k=>opt(k,TY[k],F.type)).join('')}</select></div>
+<div><label for="f-age">Published</label><select id="f-age" data-f="age">${[['','Any time'],['7','Last 7 days'],['30','Last 30 days'],['90','Last 90 days'],['old','More than 30 days ago']].map(x=>opt(x[0],x[1],F.age)).join('')}</select></div>
+<div><label for="f-ver">Source check</label><select id="f-ver" data-f="ver">${opt('','Any',F.ver)}${Object.keys(V).map(k=>opt(k,V[k][0],F.ver)).join('')}</select></div></div>
+<div class="chips"><button id="f-unread" aria-pressed="${F.unread}">Unread only</button><button id="f-clear">Clear filters</button></div><div id="list"></div>`)},
+reports(){return page(head('Reports and research','Institutional publications, data releases and papers.')+grouped(S.items.filter(i=>/report|paper|data/.test(i.type))))},
+countries(){const n={};S.items.forEach(i=>[...(i.countries||[]),...(i.region?[i.region]:[])].forEach(c=>n[c]=(n[c]||0)+1));
+const a=S.items.filter(i=>C?(i.countries||[]).includes(C)||i.region===C:i.themes.includes('pf'));
+return page(head('Ministries and countries','Pick a country, or read what finance ministries are doing.')+`<div class="chips"><button data-c="" aria-pressed="${!C}">Finance ministries</button>${Object.keys(n).sort((x,y)=>n[y]-n[x]||(x<y?-1:1)).map(c=>`<button data-c="${esc(c)}" aria-pressed="${C===c}">${esc(c)} ${n[c]}</button>`).join('')}</div>`+grouped(a))},
+deals(){const all=S.items.filter(i=>i.deal),firm=all.filter(i=>FIRM.test(i.deal.status)&&ago(i.date)<=90),by={};firm.forEach(i=>{const f=fam(i.deal.instrument);by[f]=(by[f]||0)+(+i.deal.usdM||0)});
+const mx=Math.max(1,...Object.values(by)),sum=firm.reduce((s,i)=>s+(+i.deal.usdM||0),0);
+const st=[...new Set(all.map(i=>i.deal.status))].sort(),fs=[...new Set(all.map(i=>fam(i.deal.instrument)))].sort();
+return page(head(`About ${money(sum)} in ${firm.length} firm deals over 90 days`,'Face value of deals approved, signed, issued or closed. It adds loans, bonds, guarantees and grants, so read it as activity, not net new money. Conditional, pledged and announced deals are listed but not counted.')
++`<section class="group"><h2>Firm deals by instrument</h2><div class="bars">${Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div title="${esc(k)}: ${money(v)}"><span>${esc(k)}</span><i style="width:${v/mx*100}%"></i><b>${money(v)}</b></div>`).join('')}</div></section>
+<div class="filters"><div><label for="d-fam">Instrument</label><select id="d-fam" data-d="fam">${opt('','All',DF.fam)}${fs.map(x=>opt(x,x,DF.fam)).join('')}</select></div><div><label for="d-st">Status</label><select id="d-st" data-d="st">${opt('','All',DF.st)}${st.map(x=>opt(x,x,DF.st)).join('')}</select></div></div><div><button id="csv">Copy all deals as CSV</button></div><div id="list"></div>`)},
+dates(){return page(head('Upcoming dates','Decisions, deadlines and publications to prepare for.')+`<div>${nextDates(99).map(r=>`<div class="when"><b>${esc(r.label||fmt(r.date))}</b><div>${esc(r.title)}<br><span class="small">${esc(r.who)}${r.sure?'':'. Expected, not confirmed'}</span>${S.by[r.id]?`<br><a href="#item-${esc(r.id)}">Background</a>`:''}</div></div>`).join('')||empty('No upcoming dates.')}</div>`)},
+debates(){return page(head('Debates','Where experts disagree, the best case on each side, and what evidence would settle it.')+kb('debates').map(d=>`<section class="group"><h2>${esc(d.q)}</h2><div class="duo"><div><h4>The case for</h4><ul>${(d.a||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>The case against</h4><ul>${(d.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div><p><b>Current reading:</b> ${esc(d.read)}</p><p><b>What would settle it:</b> ${esc(d.settle)}</p><ul>${links(d.items)}${ext(d.links)}</ul></section>`).join(''))},
+instruments(){const a=kb('instruments'),g=[...new Set(a.map(x=>x.group))];return page(head('Instruments and cases','How each tool works, when to use it, what goes wrong, and live examples from the hub.')+`<div class="chips"><button data-ig="" aria-pressed="${!IG}">All</button>${g.map(x=>`<button data-ig="${esc(x)}" aria-pressed="${IG===x}">${esc(x)}</button>`).join('')}</div>`+a.filter(x=>!IG||x.group===IG).map(x=>`<section class="group"><h2>${esc(x.name)}</h2><p>${esc(x.what)}</p><div class="duo"><div><h4>How it works</h4><p>${esc(x.how)}</p></div><div><h4>Use it when</h4><p>${esc(x.when)}</p></div></div><div class="cols"><div><h4>Live cases</h4><ul>${links(x.cases)}</ul><p style="margin-top:10px"><b>Ask first:</b> ${esc(x.ask)}</p></div><div><h4>What goes wrong</h4><ul>${(x.risks||[]).map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div></div></section>`).join(''))},
+ai(){return page(head('AI applications','What AI is used for in climate finance and public policy, with the strength of evidence.')+kb('ai').map(x=>`<section class="group"><div class="meta" style="margin:0"><span class="age rec">${esc(x.maturity)}</span><span>${esc(x.area)}</span></div><h2>${esc(x.name)}</h2><p>${esc(x.does)}</p><div class="duo"><div><h4>Evidence</h4><p>${esc(x.evidence)}</p></div><div><h4>Main risk</h4><p>${esc(x.risk)}</p></div></div><p><b>First step:</b> ${esc(x.start)}</p><ul>${links(x.items)}${ext(x.links)}</ul></section>`).join(''))},
+library(){const a=kb('library'),t=[['Start here','A seven-step route into the field'],['Go deeper','Go deeper'],['Data','Data and country tools'],['Courses','Courses']];
+return page(head('Reading and courses','Essential reading, in order, then data tools and free courses.')+t.map(([k,h])=>`<section class="group"><h2>${h}</h2><${k==='Start here'?'ol':'ul'}>${a.filter(x=>x.level===k).sort((x,y)=>(x.path||0)-(y.path||0)).map(x=>`<li style="margin:12px 0">${url(x.url)?`<a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}<br><span class="small">${esc(x.by)}, ${esc(x.kind)}</span><br>${esc(x.why)}</li>`).join('')}</${k==='Start here'?'ol':'ul'}></section>`).join(''))},
+saved(){const a=S.items.filter(i=>S.mine[i.id]?.saved||S.mine[i.id]?.note);const r=S.items.filter(i=>S.mine[i.id]?.read).length;
+return page(head('Saved and notes',`You have read ${r} of ${S.items.length} items.`)+(a.length?`<div>${rows(a)}</div>`:empty(S.canSave?'Nothing saved yet. Use Save on any item, or write a note, and it appears here.':'This browser is blocking storage, so nothing can be saved.'))+`<section class="group"><h2>Backup</h2><p>Saved items and notes are kept in this browser only. Download a backup before you clear browsing data, or to move them to another device.</p><div class="chips"><button id="bk-out">Download backup</button><button id="bk-in">Restore backup</button><input type="file" id="bk-file" accept=".json,application/json" hidden></div></section>`)},
+sources(){const a=kb('sources'),n=k=>S.items.filter(i=>i.verified===k).length;
+return page(head('Sources and method','What is checked, how, and how far to trust it.')+`<div class="duo">${Object.keys(V).map(k=>`<div><h4>${V[k][0]}: ${n(k)} items</h4><p>${V[k][1]}</p></div>`).join('')}<div><h4>New or old</h4><p>New means published in the last 7 days and Recent in the last 30. Labels are worked out from the publication date each time you open the page.</p></div></div>
+<p>${esc(S.status?.note||'')}</p><p class="small">Sections marked For policy and For finance are analysis written for this hub, not statements by the source. Nothing here is investment advice.</p>
+<table class="stack"><thead><tr><th>Institution</th><th>Themes</th><th>How it is checked</th></tr></thead><tbody>${a.map(s=>`<tr><td data-l="Institution">${url(s.url)?`<a href="${url(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)}</td><td data-l="Themes">${(s.themes||[]).map(t=>T[t]||'').join(', ')}</td><td data-l="Checked">${s.access==='search'?'By search, since the site blocks automated reading':'Read directly'}</td></tr>`).join('')}</tbody></table>`)}
+};
+const gapChart=()=>{const g=kb('gauges');return g.length?`<div class="gap"><h2>How far the money is from the need</h2>${g.map(r=>{const p=Math.min(100,r.have/r.need*100);return `<a href="#item-${esc(r.id)}"><div class="top"><b>${esc(r.label)}</b><span class="pc">${p<10?p.toFixed(0):Math.round(p)}%</span></div><div class="track"><i style="width:${p}%"></i></div><small><span>${esc(r.haveText)}</span><span>${esc(r.needText)}, ${esc(r.by)}</span></small></a>`}).join('')}</div>`:''};
+function daily(b){if(!b)return page(head('Today')+empty('The first daily briefing has not been written yet.'));
+const n=S.items.filter(isNew).length,r=S.by[b.read],old=ago(b.date);
+return `<section class="band pad"><div class="wrap hero"><div><p class="date soft">${long(b.date)}${old>0&&b===briefs('daily')[0]?`. Latest briefing, ${old} day${old>1?'s':''} old`:''}</p><h1>${esc(b.headline)}</h1><p>${esc(b.lede)}</p>${n?`<p class="soft">${n} item${n>1?'s':''} added since your last visit.</p>`:''}${b.watch?.length?`<h2>Watching</h2><ul>${b.watch.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>${gapChart()}</div></section>
+<div class="pad"><div class="wrap body cols"><section class="group"><h2>What to know</h2><div>${(b.items||[]).filter(x=>S.by[x.id]).map(x=>row(S.by[x.id],x.line)).join('')}</div></section>
+<div class="stackv"><section class="panel"><h2>The one to read</h2><p>${esc(b.synthesis)}</p>${r?`<p>${link(b.read)}</p>`:''}</section><section class="panel"><h2>Next dates</h2>${nextDates(4).map(d=>`<p><b>${esc(d.label||fmt(d.date))}</b><br>${esc(d.title)}</p>`).join('')}<p><a href="#dates">All dates</a></p></section></div></div></div>`}
+function weekly(b){if(!b)return page(head('This week')+empty('The first weekly briefing has not been written yet.'));
+return `<section class="band pad"><div class="wrap"><p class="soft" style="margin-bottom:12px">Week of ${esc(b.week||fmt(b.date))}</p><h1>${esc(b.headline)}</h1><p style="margin-top:16px;font-size:17px">${esc(b.lede)}</p></div></section>
+<div class="pad"><div class="wrap body cols"><div class="stackv" style="gap:32px">${(b.sections||[]).map(s=>`<section class="group"><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p><ul>${links(s.ids)}</ul></section>`).join('')}</div><div class="stackv"><section class="panel"><h2>Hypothesis to test</h2><p>${esc(b.synthesis)}</p></section><section class="panel"><h2>Watching</h2><ul>${(b.watch||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section></div></div></div>`}
+function theme(k){const a=S.items.filter(i=>i.themes.includes(k)),d=kb('debates').filter(x=>(x.themes||[]).includes(k)),l=kb('library').filter(x=>x.theme===k);
+return page(head(T[k],TD[k])+`<div class="cols"><div class="stackv" style="gap:36px">${grouped(a)}</div><div class="stackv">${d.length?`<section class="panel"><h2>Open debates</h2><ul>${d.map(x=>`<li><a href="#debates">${esc(x.q)}</a></li>`).join('')}</ul></section>`:''}${l.length?`<section class="panel"><h2>Essential reading</h2><ul>${l.map(x=>`<li>${url(x.url)?`<a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:''}</li>`).join('')}</ul></section>`:''}</div></div>`)}
+
+const match=()=>{const q=F.q.toLowerCase().split(/\s+/).filter(Boolean);return S.items.filter(i=>(!F.theme||i.themes.includes(F.theme))&&(!F.type||i.type===F.type)&&(!F.ver||i.verified===F.ver)&&(!F.unread||!S.mine[i.id]?.read)&&(!F.age||(F.age==='old'?ago(i.date)>30:ago(i.date)<=+F.age))&&q.every(w=>i._t.includes(w)))};
+const dealList=()=>S.items.filter(i=>i.deal&&(!DF.fam||fam(i.deal.instrument)===DF.fam)&&(!DF.st||i.deal.status===DF.st));
+function list(){const el=$('#list');if(!el)return;const a=route()==='deals'?dealList():match();
+el.innerHTML=`<p class="small" style="margin-bottom:12px" role="status">${a.length} item${a.length===1?'':'s'}</p>`+(a.length?rows(a.slice(0,shown))+(a.length>shown?`<p style="margin-top:18px"><button id="morebtn">Show ${Math.min(40,a.length-shown)} more</button></p>`:''):empty('Nothing matches. Clear a filter or try another word.'))}
+const route=()=>location.hash.slice(1)||'today';
+function nav(){const r=route(),n=S.items.filter(isNew).length;$('#nav').innerHTML=NAV.map(([h,l])=>`<div><h2>${h}</h2>${l.map(([k,t])=>`<a href="#${k}"${r===k?' aria-current="page"':''}>${t}${k==='feed'&&n?`<span>${n} new</span>`:''}</a>`).join('')}</div>`).join('');
+const u=S.status?.updated;$('#stamp').textContent=u?`Updated ${fmt(u.slice(0,10))}, ${u.slice(11,16)}`:''}
+function draw(){nav();if(!S.ready){return}
+const r=route();let h;
+if(!S.items.length)h=page(head('Climate finance intelligence hub')+empty(S.err||'No developments have been added yet. The next scheduled run fills this page.'));
+else if(r.startsWith('item-')){const i=S.by[r.slice(5)];if(i)open.add(i.id);h=page(i?`<p><a href="#feed">All developments</a></p><div>${row(i)}</div><p class="small">Themes: ${i.themes.map(t=>`<a href="#theme-${t}">${T[t]}</a>`).join(', ')}</p>`:head('Not found')+empty('That item is no longer in the hub.'))}
+else if(r.startsWith('brief-')){const b=S.briefings[r.slice(6)];h=b?(b.kind==='weekly'?weekly(b):daily(b)):page(head('Not found'))}
+else if(r.startsWith('theme-')&&T[r.slice(6)])h=theme(r.slice(6));
+else h=(Object.hasOwn(W,r)?W[r]:W.today)();
+main.innerHTML=h;list()}
+function go(){shown=40;$('#nav').classList.remove('on');$('#menu').setAttribute('aria-expanded','false');draw();scrollTo(0,0);main.focus({preventScroll:true})}
+function say(t){const s=$('#say');s.textContent=t;s.hidden=false;clearTimeout(say.t);say.t=setTimeout(()=>s.hidden=true,2600)}
+
+function index(){const m={};Object.values(S.batches).sort((a,b)=>String(a.created)<String(b.created)?-1:1).forEach(b=>(b.items||[]).forEach(i=>{if(i&&i.id&&i.date)m[i.id]={...i,themes:(i.themes||[]).filter(t=>T[t]),created:m[i.id]?.created||b.created}}));
+S.by=m;S.items=Object.values(m).filter(i=>!i.removed).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:(b.importance||0)-(a.importance||0));
+S.items.forEach(i=>i._t=[i.title,i.source,i.summary,...(i.findings||[]),i.why,...(i.countries||[]),i.region,i.deal?.instrument,i.deal?.parties,i.deal?.sector,...i.themes.map(t=>T[t])].join(' ').toLowerCase())}
+const got={};let tm;
+function changed(k){got[k]=1;if(k==='batches')index();clearTimeout(tm);tm=setTimeout(()=>{if(!S.ready&&!(got.batches&&got.briefings&&got.kb))return;S.ready=true;
+if(document.activeElement?.matches?.('textarea,input,select')&&main.contains(document.activeElement)){nav();return}
+const y=scrollY;draw();scrollTo(0,y);
+if(S.items.length){const mx=Object.values(S.batches).reduce((a,b)=>b.created>a?b.created:a,'');try{localStorage.setItem('hub-seen',mx)}catch{}}},30)}
+function patch(id){const m=S.mine[id]||{};document.querySelectorAll(`[data-id="${CSS.escape(id)}"]`).forEach(e=>{e.classList.toggle('read',!!m.read);const s=e.querySelector('[data-flag=saved]'),r=e.querySelector('[data-flag=read]');s.setAttribute('aria-pressed',!!m.saved);s.textContent=m.saved?'Saved':'Save';r.setAttribute('aria-pressed',!!m.read);r.textContent=m.read?'Read':'Mark read';const t=e.querySelector('textarea');if(t&&t!==document.activeElement&&!(id in drafts))t.value=m.note||''})}
+
+const chain={};
+function save(id,part){if(!mineCol){say('This browser is blocking storage.');return Promise.reject()}
+const p=(chain[id]||Promise.resolve()).catch(()=>{}).then(()=>{const d={...part,at:new Date().toISOString()},r=mineCol.doc(id);return r.update(d).catch(e=>{if(e?.code!=='invalid_argument')throw e;return r.set(d)})});chain[id]=p;return p}
+const tn={};
+function saveNote(id){const v=drafts[id];clearTimeout(tn[id]);if(v==null)return;const st=t=>{const e=document.querySelector(`[data-ns="${CSS.escape(id)}"]`);if(e)e.textContent=t};st('Saving');
+save(id,{note:v}).then(()=>{S.mine[id]={...S.mine[id],note:v};if(drafts[id]===v)delete drafts[id];st('Saved in this browser.')},()=>st('Not saved. Your text is still here; type again to retry.'))}
+
+$('#menu').onclick=e=>{const o=$('#nav').classList.toggle('on');e.target.setAttribute('aria-expanded',o)};
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a')?.getAttribute('href')===location.hash)go()});
+main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const art=b.closest('[data-id]'),id=art?.dataset.id;
+if(b.dataset.open){const o=!open.has(id);o?open.add(id):open.delete(id);if(!o)saveNote(id);art.querySelector('[data-body]').innerHTML=o?rowBody(S.by[id]):'';b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Findings and implications'}
+else if(b.dataset.flag){const k=b.dataset.flag,was=S.mine[id]||{};if(!mineCol){say('This browser is blocking storage.');return}S.mine[id]={...was,[k]:!was[k]};patch(id);save(id,{[k]:!was[k]}).catch(()=>{S.mine[id]={...S.mine[id],[k]:!!was[k]};patch(id);say('That did not save. Try again.')})}
+else if('c' in b.dataset){C=b.dataset.c;const y=scrollY;draw();scrollTo(0,y)}
+else if('ig' in b.dataset){IG=b.dataset.ig;draw()}
+else if(b.id==='bk-out')backup()
+else if(b.id==='bk-in')$('#bk-file').click()
+else if(b.id==='morebtn'){shown+=40;list()}
+else if(b.id==='f-unread'){F.unread=!F.unread;b.setAttribute('aria-pressed',F.unread);shown=40;list()}
+else if(b.id==='f-clear'){F={q:'',theme:'',type:'',age:'',ver:'',unread:false};shown=40;draw()}
+else if(b.id==='csv'){const q=s=>'"'+String(s??'').replace(/"/g,'""').replace(/^([=+\-@])/,"'$1")+'"';const t=[['Date','Deal','Amount','USD m','Instrument','Status','Parties','Sector','Source','Link'],...S.items.filter(i=>i.deal).map(i=>[i.date,i.title,i.deal.text,i.deal.usdM,i.deal.instrument,i.deal.status,i.deal.parties,i.deal.sector,i.source,i.url])].map(r=>r.map(q).join(',')).join('\n');
+(navigator.clipboard?.writeText(t)||Promise.reject()).then(()=>say('Copied. Paste into a spreadsheet.'),()=>say('Copying was blocked here.'))}});
+main.addEventListener('input',e=>{const t=e.target;if(t.dataset.f){F[t.dataset.f]=t.value;shown=40;list()}else if(t.dataset.d){DF[t.dataset.d]=t.value;list()}else if(t.dataset.note){const id=t.dataset.note;drafts[id]=t.value;clearTimeout(tn[id]);tn[id]=setTimeout(()=>saveNote(id),800)}});
+main.addEventListener('change',e=>{if(e.target.id==='bk-file'&&e.target.files[0]){restore(e.target.files[0]);e.target.value=''}});
+main.addEventListener('focusout',e=>{if(e.target.dataset?.note)saveNote(e.target.dataset.note)});
+addEventListener('hashchange',go);
+
+const KEY='hub-mine',plain=o=>o&&typeof o==='object'&&!Array.isArray(o);
+function readMine(){const o=JSON.parse(localStorage.getItem(KEY)||'{}');return plain(o)?o:{}}
+function store(id,d){const o=readMine();o[id]={...o[id],...d};localStorage.setItem(KEY,JSON.stringify(o))}
+function openStore(){try{localStorage.setItem('hub-test','1');localStorage.removeItem('hub-test');S.mine=readMine()}catch{return}
+S.canSave=true;mineCol={doc:id=>({update:async d=>store(id,d)})};
+addEventListener('storage',e=>{if(e.key!==KEY)return;let o;try{o=readMine()}catch{return}const ids=new Set([...Object.keys(S.mine),...Object.keys(o)]);S.mine=o;ids.forEach(patch)})}
+function backup(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({hub:1,mine:readMine()},null,1)],{type:'application/json'}));a.download='climate-hub-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)}
+async function restore(f){try{const d=JSON.parse(await f.text());if(d?.hub!==1||!plain(d.mine))throw 0;const o=readMine();let n=0;
+for(const [id,m] of Object.entries(d.mine)){if(!plain(m)||id==='__proto__')continue;const c={saved:!!m.saved,read:!!m.read,note:typeof m.note==='string'?m.note:'',at:String(m.at||'')},h=o[id];
+if(!h||String(h.at||'')<c.at)o[id]=c;n++}
+localStorage.setItem(KEY,JSON.stringify(o));S.mine=o;drafts={};draw();say(`Backup restored: ${n} item${n===1?'':'s'}.`)}catch{say('That file is not a hub backup.')}}
+let loadedAt=0;
+function load(){const t=document.createElement('script');t.src='data.js?t='+Math.floor(Date.now()/6e4);
+t.onload=()=>{t.remove();const d=window.HUB;if(!d?.batches)return t.onerror();loadedAt=Date.now();
+for(const k of ['batches','briefings','kb']){S[k]=Object.fromEntries(Object.entries(d[k]).map(([id,v])=>[id,{...v,_id:id}]))}
+S.status=d.status||null;['briefings','kb','batches'].forEach(changed)};
+t.onerror=()=>{t.remove();if(!S.ready){S.err='The data could not be loaded. Check your connection and reload the page.';S.ready=true;draw()}};
+document.head.append(t)}
+addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loadedAt>9e5)load()});
+openStore();draw();load();
+}
+</script></body></html>
